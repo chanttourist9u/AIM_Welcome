@@ -127,6 +127,10 @@
   .photo-caption .eyebrow{ margin-bottom:1vh; }
   .photo-caption .headline{ font-size:3.4vw; }
   .photo-caption .sub{ font-size:1.3vw; max-width:60vw; margin-top:1.4vh; }
+  .credentials{
+    margin-top:2.2vh; display:flex; flex-direction:column; gap:0.6vh;
+    font-size:0.9vw; color:var(--yellow); letter-spacing:0.3px;
+  }
 
   /* ----- Office team slide ----- */
   .team-grid{
@@ -241,7 +245,7 @@
   <div class="slide" data-slide="established">
     <div class="stats-wrap">
       <div class="stats-title">Established &amp; Accredited</div>
-      <div class="tile-grid">
+      <div class="tile-grid" style="grid-template-columns:repeat(5, 1fr);">
         <div class="tile c-yellow">
           <div class="tile-label">Established</div>
           <div class="tile-number">1982</div>
@@ -254,16 +258,21 @@
         </div>
         <div class="tile c-orange">
           <div class="tile-label">Quality</div>
-          <div class="tile-number text-size">ISO 9001:2015</div>
+          <div class="tile-number text-size" style="font-size:1.5vw;">ISO 9001:2015</div>
           <div class="tile-sub tight">quality management system</div>
         </div>
         <div class="tile c-green">
           <div class="tile-label">Environmental</div>
-          <div class="tile-number text-size">ISO 14001:2015</div>
+          <div class="tile-number text-size" style="font-size:1.5vw;">ISO 14001:2015</div>
           <div class="tile-sub tight">environmental management system</div>
         </div>
+        <div class="tile c-yellow">
+          <div class="tile-label">Health &amp; Safety</div>
+          <div class="tile-number text-size" style="font-size:1.5vw;">ISO 45001:2018</div>
+          <div class="tile-sub tight">occupational health &amp; safety</div>
+        </div>
       </div>
-      <div class="accred-note">Also accredited by Achilles (Supplier No. 052453) and CHAS — the Contractors Health &amp; Safety Assessment Scheme.</div>
+      <div class="accred-note">Also accredited by Achilles UVDB (Silver Plus) and CHAS (Advanced) — the Contractors Health &amp; Safety Assessment Scheme.</div>
     </div>
   </div>
 
@@ -277,6 +286,10 @@
         <div class="eyebrow">Our Directors</div>
         <div class="headline" style="font-size:3vw;">Chic Scrimgeour &amp; Andrew Morrison</div>
         <div class="sub">Pictured on site at Bell's Sports Centre, Perth.</div>
+        <div class="credentials">
+          <span>Chic Scrimgeour — Site Safety Plus (Director's Role for H&amp;S), Mental Health First Aid</span>
+          <span>Andrew Morrison — SMSTS, Mental Health First Aid</span>
+        </div>
       </div>
     </div>
   </div>
@@ -372,6 +385,9 @@
       </div>
     </div>
   </div>
+
+  <!-- SLIDE: AWARD WINNER -->
+
 
   <!-- SLIDE: SAFETY / TEAM -->
   <div class="slide" data-slide="safety">
